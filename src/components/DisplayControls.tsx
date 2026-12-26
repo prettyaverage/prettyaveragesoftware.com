@@ -6,6 +6,13 @@ export default function DisplayControls() {
   useEffect(() => {
     const media = matchMedia("(prefers-color-scheme: dark)");
     const labels = () => {
+      // A chosen theme can differ from the system one the media queries follow.
+      const background = getComputedStyle(document.documentElement)
+        .getPropertyValue("--bg")
+        .trim();
+      document
+        .querySelectorAll('meta[name="theme-color"]')
+        .forEach((meta) => meta.setAttribute("content", background));
       themeButton.current?.setAttribute(
         "aria-label",
         document.documentElement.dataset.theme === "dark"
