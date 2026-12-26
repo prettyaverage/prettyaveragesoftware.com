@@ -42,7 +42,12 @@ export const metadata: Metadata = {
   },
 };
 const appearanceScript = `(function(){try{var t=localStorage.getItem('site-theme-v1')||'system';document.documentElement.dataset.theme=t==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t;document.documentElement.dataset.motion=localStorage.getItem('site-motion-v1')||'running'}catch(e){document.documentElement.dataset.theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}})()`;
-export const viewport: Viewport = { themeColor: "#f6f6f6" };
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f6f6f6" },
+    { media: "(prefers-color-scheme: dark)", color: "#151515" },
+  ],
+};
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {

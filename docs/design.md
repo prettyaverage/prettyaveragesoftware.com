@@ -14,6 +14,6 @@ The first dot falls vertically from the left logo. Its accelerating fall ends in
 
 Adrian Ross appears in the About section as “The average engineer.”
 
-Automatic motion pauses outside the viewport or in a hidden tab. Reduced motion renders a resting point, retaining immediate keyboard interaction. A single sun/moon button toggles appearance. Hover or keyboard focus nearby reveals a small pause/resume button with a minimal tooltip; touch devices keep it visible. Both settings persist in the footer. A small early script sets the saved theme before the page paints.
+Automatic motion pauses outside the viewport or in a hidden tab. Reduced motion renders a resting point, retaining immediate keyboard interaction. A single sun/moon button toggles appearance. Hover or keyboard focus nearby reveals a small pause/resume button with a minimal tooltip; touch devices keep it visible. Both settings persist in the footer. The browser's theme color follows the active theme. A small early script sets the saved theme before the page paints.
 
 Reusable vectors live in public/brand; curve-geometry.ts is the sole geometry for the interactive hero. No animation library or GIF is used.
